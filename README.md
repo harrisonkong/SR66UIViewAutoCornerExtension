@@ -11,7 +11,7 @@
 | :--- | :--- | :--- | :--- |
 | v1.0.0 | 2026-11-20 | Initial Swift Package Manager release | @harrisonkong |
 
-## MINIMUM REQUIREMENTS ##
+## MINIMUM REQUIREMENTS
 
 **Swift** 6.0 or above
 
@@ -24,7 +24,7 @@
 
 Swift Package Manager automatically resolves these dependencies.
 
-## WHAT IS IT? ##
+## WHAT IS IT?
 
 Using a fixed corner radius in rectangular views often leads to inconsistent results when the device is rotated or when the view is resized. This package provides the basic functionality to calculate a corner radius dynamically based on the dimensions of the view.
 
@@ -50,7 +50,7 @@ Import the package in source files that use it:
 import SR66UIViewAutoCornerExtension
 ```
 
-## HOW TO USE IT ##
+## HOW TO USE IT
 
 For a use case, see `SR66UIView` at [SR66UIView](https://github.com/harrisonkong/SR66UIView)
 
