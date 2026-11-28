@@ -1,9 +1,13 @@
 # <img src="./docs/logo256.jpg" width="40" height="40" alt="skyRoute66 logo" style="vertical-align:middle"> SR66UIViewAutoCornerExtension
+
+#### A Swift UIView extension for UIKit that simplifies automatic corner rounding based on a view's width, height, shorter edge, longer edge, or a constant radius, with support for dynamic layout changes.
+
 ![Swift](https://img.shields.io/static/v1?label=Swift&message=6.0%20or%20above&color=%23FF4400&style=plastic)
 ![iOS](https://img.shields.io/static/v1?label=iOS&message=13.0%20or%20above&color=yellow&style=plastic)
 ![License](https://img.shields.io/static/v1?label=license&message=MIT&color=green&style=plastic)
 ![Category](https://img.shields.io/static/v1?label=category&message=User%20Interface&color=blue&style=plastic) 
-## skyRoute66 UIView Auto Corner-Rounding
+
+---
 
 ## VERSION HISTORY
 
@@ -38,7 +42,7 @@ In Xcode, select:
 
 Enter the Git repository URL:
 
-```
+```url
 https://github.com/harrisonkong/SR66UIViewAutoCornerExtension
 ```
 
@@ -83,6 +87,7 @@ The corner radius can be dynamically calculated or set to a constant based on on
 - a constant value
 
 Descendants can call the following method to update the corner radius of the layer when the view is ready to redraw.
+
 ```swift
 public func updateCornerRadius()
 ```
